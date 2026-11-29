@@ -3,15 +3,15 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-11-28 17:34 UTC
+Last updated: 2026-11-29 17:54 UTC
 
 ## Summary
 
-- Models returned: **19**
-- TEE/confidential-compute models: **11/19**
-- Models advertising `tools`: **19**
-- Models advertising `json_mode`: **19**
-- Models advertising `structured_outputs`: **19**
+- Models returned: **24**
+- TEE/confidential-compute models: **16/24**
+- Models advertising `tools`: **24**
+- Models advertising `json_mode`: **24**
+- Models advertising `structured_outputs`: **24**
 - The models endpoint carries pricing and capability metadata, but not TTFT/TPS latency stats. For live latency/throughput data, use `GET https://api.chutes.ai/invocations/stats/llm` or the `default:latency` / `default:throughput` routing aliases.
 
 ## Live model table (USD per 1M tokens)
@@ -34,8 +34,13 @@ Last updated: 2026-11-28 17:34 UTC
 | `Qwen/Qwen3.5-27B-TEE` | 0.2 | 1.75 | 0.02 | 262k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V4-Flash-0731-TEE` | 0.44 | 1.32 | 0.044 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.8-27B-TEE` | 0.039 | 1.25 | 0.0039 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `orcarouter/Qwen3.8-27B-Uncensored-TEE` | 0.039 | 1.25 | 0.0039 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` | 0.25 | 1.07 | 0.025 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V3.2-TEE` | 1 | 1 | 0.1 | 131k | fp8 | sglang | yes | text | json_mode, tools, reasoning, structured_outputs |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 0.195 | 0.78 | 0.02 | 1000k | — | chutes | no | text+image | json_mode, structured_outputs, tools, reasoning |
+| `dealignai/GLM-5.3-Flash-UNCENSORED-TEE` | 0.12 | 0.45 | 0.012 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
+| `OpenUncensored/Inkling-2-Mini-Uncensored-TEE` | 0.1 | 0.4 | 0.01 | 262k | bf16 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `coder3101/gemma-4-31B-it-heretic-TEE` | 0.12 | 0.37 | 0.012 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `google/gemma-4-31B-turbo-TEE` | 0.12 | 0.37 | 0.012 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 
 ## Quick picks generated from the live snapshot
@@ -43,27 +48,27 @@ Last updated: 2026-11-28 17:34 UTC
 ### Cheapest listed models
 
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
-- `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
-- `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.195/$0.78, context 1000k, text+image)
+- `orcarouter/Qwen3.8-27B-Uncensored-TEE` ($0.039/$1.25, context 262k, text+image)
+- `OpenUncensored/Inkling-2-Mini-Uncensored-TEE` ($0.1/$0.4, context 262k, text+image)
 
 ### Cheapest image-capable models
 
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
-- `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
-- `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.195/$0.78, context 1000k, text+image)
+- `orcarouter/Qwen3.8-27B-Uncensored-TEE` ($0.039/$1.25, context 262k, text+image)
+- `OpenUncensored/Inkling-2-Mini-Uncensored-TEE` ($0.1/$0.4, context 262k, text+image)
 
 ### Largest context windows
 
+- `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` ($0.25/$1.07, context 1049k, text)
+- `dealignai/GLM-5.3-Flash-UNCENSORED-TEE` ($0.12/$0.45, context 1049k, text)
 - `deepseek-ai/DeepSeek-V4-Flash-0731-TEE` ($0.44/$1.32, context 1049k, text)
-- `moonshotai/Kimi-K3-TEE` ($1.85/$9.5, context 1049k, text+image+video)
-- `zai-org/GLM-5.2-Fast` ($2.45/$7.7, context 1049k, text)
 
 ### Tool-capable examples
 
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
-- `moonshotai/Kimi-K2.6-TEE` ($0.39/$1.8, context 262k, text+image+video)
 - `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.195/$0.78, context 1000k, text+image)
+- `moonshotai/Kimi-K2.6-TEE` ($0.39/$1.8, context 262k, text+image+video)
 - `zai-org/GLM-5.1-TEE` ($0.9/$2.9, context 203k, text)
 
 ## Routing aliases
