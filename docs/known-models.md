@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-11-29 17:54 UTC
+Last updated: 2026-11-30 22:38 UTC
 
 ## Summary
 
@@ -24,20 +24,20 @@ Last updated: 2026-11-29 17:54 UTC
 | `Qwen/Qwen3.8-Max-0902` | 2 | 6 | 0.25 | 1000k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen4-Max` | 1.5 | 4.5 | 0.075 | 1000k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `zai-org/GLM-5.2-TEE` | 1.25 | 3.95 | 0.125 | 1049k | fp4 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
+| `zai-org/GLM-5.3` | 1.225 | 3.85 | 0.245 | 1049k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
 | `moonshotai/Kimi-K2.7-Code` | 0.832 | 3.5 | 0.167 | 262k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.5-397B-A17B-TEE` | 0.45 | 3 | 0.045 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `zai-org/GLM-5.1-TEE` | 0.9 | 2.9 | 0.09 | 203k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V4-Pro-0813` | 0.85 | 2.65 | 0.15 | 1000k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
-| `zai-org/GLM-5.3` | 0.8 | 2.5 | 0.16 | 1049k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.6-27B-TEE` | 0.25 | 2 | 0.025 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `moonshotai/Kimi-K2.6-TEE` | 0.39 | 1.8 | 0.039 | 262k | int4 | vllm | yes | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.5-27B-TEE` | 0.2 | 1.75 | 0.02 | 262k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V4-Flash-0731-TEE` | 0.44 | 1.32 | 0.044 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.8-27B-TEE` | 0.039 | 1.25 | 0.0039 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `orcarouter/Qwen3.8-27B-Uncensored-TEE` | 0.039 | 1.25 | 0.0039 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 0.3 | 1.2 | 0.03 | 1000k | — | chutes | no | text+image | json_mode, structured_outputs, tools, reasoning |
 | `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` | 0.25 | 1.07 | 0.025 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V3.2-TEE` | 1 | 1 | 0.1 | 131k | fp8 | sglang | yes | text | json_mode, tools, reasoning, structured_outputs |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 0.195 | 0.78 | 0.02 | 1000k | — | chutes | no | text+image | json_mode, structured_outputs, tools, reasoning |
 | `dealignai/GLM-5.3-Flash-UNCENSORED-TEE` | 0.12 | 0.45 | 0.012 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `OpenUncensored/Inkling-2-Mini-Uncensored-TEE` | 0.1 | 0.4 | 0.01 | 262k | bf16 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `coder3101/gemma-4-31B-it-heretic-TEE` | 0.12 | 0.37 | 0.012 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
@@ -65,11 +65,11 @@ Last updated: 2026-11-29 17:54 UTC
 
 ### Tool-capable examples
 
-- `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
-- `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.195/$0.78, context 1000k, text+image)
+- `Qwen/Qwen3.5-27B-TEE` ($0.2/$1.75, context 262k, text+image)
+- `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `moonshotai/Kimi-K2.6-TEE` ($0.39/$1.8, context 262k, text+image+video)
-- `zai-org/GLM-5.1-TEE` ($0.9/$2.9, context 203k, text)
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.3/$1.2, context 1000k, text+image)
 
 ## Routing aliases
 
