@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-02 06:57 UTC
+Last updated: 2026-12-03 11:38 UTC
 
 ## Summary
 
@@ -27,8 +27,8 @@ Last updated: 2026-12-02 06:57 UTC
 | `zai-org/GLM-5.3` | 1.225 | 3.85 | 0.245 | 1049k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
 | `moonshotai/Kimi-K2.7-Code` | 0.832 | 3.5 | 0.167 | 262k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.5-397B-A17B-TEE` | 0.45 | 3 | 0.045 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
-| `Amazon-FMR/Ergo-TEE` | 0.95 | 2.95 | 0.095 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
 | `zai-org/GLM-5.1-TEE` | 0.9 | 2.9 | 0.09 | 203k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
+| `Amazon-FMR/Ergo-TEE` | 0.85 | 2.65 | 0.085 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
 | `deepseek-ai/DeepSeek-V4-Pro-0813` | 0.85 | 2.65 | 0.15 | 1000k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.6-27B-TEE` | 0.25 | 2 | 0.025 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `moonshotai/Kimi-K2.6-TEE` | 0.39 | 1.8 | 0.039 | 262k | int4 | vllm | yes | text+image+video | json_mode, structured_outputs, tools, reasoning |
@@ -61,7 +61,7 @@ Last updated: 2026-12-02 06:57 UTC
 
 ### Largest context windows
 
-- `Amazon-FMR/Ergo-TEE` ($0.95/$2.95, context 1049k, text)
+- `Amazon-FMR/Ergo-TEE` ($0.85/$2.65, context 1049k, text)
 - `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` ($0.25/$1.07, context 1049k, text+image)
 - `dealignai/GLM-5.3-Flash-UNCENSORED-TEE` ($0.12/$0.45, context 1049k, text)
 
@@ -70,7 +70,7 @@ Last updated: 2026-12-02 06:57 UTC
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
 - `moonshotai/Kimi-K2.6-TEE` ($0.39/$1.8, context 262k, text+image+video)
-- `Qwen/Qwen3.6-27B-TEE` ($0.25/$2, context 262k, text+image)
+- `deepseek-ai/DeepSeek-V3.2-TEE` ($1/$1, context 131k, text)
 - `zai-org/GLM-5.1-TEE` ($0.9/$2.9, context 203k, text)
 
 ## Routing aliases
