@@ -3,12 +3,12 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-03 11:38 UTC
+Last updated: 2026-12-04 18:01 UTC
 
 ## Summary
 
-- Models returned: **26**
-- TEE/confidential-compute models: **18/26**
+- Models returned: **27**
+- TEE/confidential-compute models: **19/27**
 - Models advertising `tools`: **26**
 - Models advertising `json_mode`: **26**
 - Models advertising `structured_outputs`: **26**
@@ -26,6 +26,7 @@ Last updated: 2026-12-03 11:38 UTC
 | `zai-org/GLM-5.2-TEE` | 1.25 | 3.95 | 0.125 | 1049k | fp4 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `zai-org/GLM-5.3` | 1.225 | 3.85 | 0.245 | 1049k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
 | `moonshotai/Kimi-K2.7-Code` | 0.832 | 3.5 | 0.167 | 262k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
+| `zai-org/GLM-5.2-TEE-H200` | 1.05 | 3.35 | 0.105 | 262k | — | sglang | yes | text | — |
 | `Qwen/Qwen3.5-397B-A17B-TEE` | 0.45 | 3 | 0.045 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `zai-org/GLM-5.1-TEE` | 0.9 | 2.9 | 0.09 | 203k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `Amazon-FMR/Ergo-TEE` | 0.85 | 2.65 | 0.085 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
@@ -70,7 +71,7 @@ Last updated: 2026-12-03 11:38 UTC
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.039/$1.25, context 262k, text+image)
 - `moonshotai/Kimi-K2.6-TEE` ($0.39/$1.8, context 262k, text+image+video)
-- `deepseek-ai/DeepSeek-V3.2-TEE` ($1/$1, context 131k, text)
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.3/$1.2, context 1000k, text+image)
 - `zai-org/GLM-5.1-TEE` ($0.9/$2.9, context 203k, text)
 
 ## Routing aliases
