@@ -3,15 +3,15 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-07 22:55 UTC
+Last updated: 2026-12-08 21:23 UTC
 
 ## Summary
 
-- Models returned: **28**
-- TEE/confidential-compute models: **20/28**
-- Models advertising `tools`: **28**
-- Models advertising `json_mode`: **28**
-- Models advertising `structured_outputs`: **28**
+- Models returned: **27**
+- TEE/confidential-compute models: **19/27**
+- Models advertising `tools`: **27**
+- Models advertising `json_mode`: **27**
+- Models advertising `structured_outputs`: **27**
 - The models endpoint carries pricing and capability metadata, but not TTFT/TPS latency stats. For live latency/throughput data, use `GET https://api.chutes.ai/invocations/stats/llm` or the `default:latency` / `default:throughput` routing aliases.
 
 ## Live model table (USD per 1M tokens)
@@ -28,11 +28,10 @@ Last updated: 2026-12-07 22:55 UTC
 | `moonshotai/Kimi-K2.7-Code` | 0.832 | 3.5 | 0.167 | 262k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.5-397B-A17B-TEE` | 0.45 | 3 | 0.045 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `zai-org/GLM-5.1-TEE` | 0.85 | 2.75 | 0.085 | 203k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
-| `Amazon-FMR/Ergo-TEE` | 0.85 | 2.65 | 0.030005 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
+| `Amazon-FMR/Ergo-TEE` | 0.85 | 2.65 | 0.028475 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
 | `deepseek-ai/DeepSeek-V4-Pro-0813` | 0.85 | 2.65 | 0.15 | 1000k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
-| `Qwen/Qwen3.6-27B-TEE` | 0.25 | 2.43 | 0.025 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `Qwen/Qwen3.6-27B-TEE` | 0.249 | 2.43 | 0.0249 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `moonshotai/Kimi-K2.6-TEE` | 0.54 | 2.28 | 0.054 | 262k | int4 | vllm | yes | text+image+video | json_mode, structured_outputs, tools, reasoning |
-| `zai-org/GLM-5.2-W4AFP8-TEE` | 0.55 | 1.75 | 0.055 | 1049k | int4 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.5-27B-TEE` | 0.18 | 1.5 | 0.018 | 262k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `deepseek-ai/DeepSeek-V4-Flash-0731-TEE` | 0.44 | 1.32 | 0.044 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `orcarouter/Qwen3.8-27B-Uncensored-TEE` | 0.039 | 1.25 | 0.0039 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
@@ -44,20 +43,20 @@ Last updated: 2026-12-07 22:55 UTC
 | `coder3101/gemma-4-31B-it-heretic-TEE` | 0.12 | 0.37 | 0.012 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `google/gemma-4-31B-turbo-TEE` | 0.12 | 0.37 | 0.012 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `Qwen/Qwen4-35B-A3B-TEE` | 0.039 | 0.29 | 0.002925 | 1049k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
-| `google/gemma-4-26B-A4B-it-TEE` | 0.045 | 0.165 | 0.0045 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
-| `thinkingmachines/Inkling-2-Mini-TEE` | 0.025 | 0.1 | 0.0025 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `google/gemma-4-26B-A4B-it-TEE` | 0.0433 | 0.159 | 0.00433 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `thinkingmachines/Inkling-2-Mini-TEE` | 0.0241 | 0.0965 | 0.00241 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 
 ## Quick picks generated from the live snapshot
 
 ### Cheapest listed models
 
-- `thinkingmachines/Inkling-2-Mini-TEE` ($0.025/$0.1, context 262k, text+image)
+- `thinkingmachines/Inkling-2-Mini-TEE` ($0.0241/$0.0965, context 262k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.034/$1.25, context 262k, text+image)
 - `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
 
 ### Cheapest image-capable models
 
-- `thinkingmachines/Inkling-2-Mini-TEE` ($0.025/$0.1, context 262k, text+image)
+- `thinkingmachines/Inkling-2-Mini-TEE` ($0.0241/$0.0965, context 262k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.034/$1.25, context 262k, text+image)
 - `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
 
@@ -70,9 +69,9 @@ Last updated: 2026-12-07 22:55 UTC
 ### Tool-capable examples
 
 - `Qwen/Qwen3.8-27B-TEE` ($0.034/$1.25, context 262k, text+image)
-- `google/gemma-4-26B-A4B-it-TEE` ($0.045/$0.165, context 262k, text+image)
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
+- `google/gemma-4-26B-A4B-it-TEE` ($0.0433/$0.159, context 262k, text+image)
+- `thinkingmachines/Inkling-2-Mini-TEE` ($0.0241/$0.0965, context 262k, text+image)
 - `deepseek-ai/DeepSeek-V4.1-Flash-1017` ($0.3/$1.2, context 1000k, text+image)
 
 ## Routing aliases
