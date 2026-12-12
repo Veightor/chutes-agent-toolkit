@@ -32,10 +32,10 @@
       "tagline": "Halo Guard Alpha 4B"
     },
     {
-      "category": "chat-llm",
-      "chat_llm": true,
+      "category": "other",
+      "chat_llm": false,
       "chute_id": "398651e1-5f85-5e50-a513-7c5324e8e839",
-      "in_v1_models_snapshot": true,
+      "in_v1_models_snapshot": false,
       "input_modalities": [
         "text"
       ],
@@ -51,10 +51,10 @@
       "tagline": "deepseek-ai/DeepSeek-V3.2"
     },
     {
-      "category": "chat-llm",
-      "chat_llm": true,
+      "category": "other",
+      "chat_llm": false,
       "chute_id": "b4d58772-e72b-55d1-9d73-d30dff6d2ed8",
-      "in_v1_models_snapshot": true,
+      "in_v1_models_snapshot": false,
       "input_modalities": [],
       "llms_txt": "https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-flash-0731-tee/llms.txt",
       "modalities": null,
@@ -86,10 +86,10 @@
       "tagline": "Gemma-4-31B-IT NVFP4 with DFlash speculative decoding"
     },
     {
-      "category": "chat-llm",
-      "chat_llm": true,
+      "category": "vision-understanding",
+      "chat_llm": false,
       "chute_id": "aac09863-35b4-5d9b-9b67-6e6a9d54273a",
-      "in_v1_models_snapshot": true,
+      "in_v1_models_snapshot": false,
       "input_modalities": [
         "text",
         "image",
@@ -175,10 +175,10 @@
       "tagline": "Qwen/Qwen3-32B, FP8 precision with DFLASH speculative decoding"
     },
     {
-      "category": "chat-llm",
-      "chat_llm": true,
+      "category": "vision-understanding",
+      "chat_llm": false,
       "chute_id": "51a4284a-a5a0-5e44-a9cc-6af5a2abfbcf",
-      "in_v1_models_snapshot": true,
+      "in_v1_models_snapshot": false,
       "input_modalities": [
         "text",
         "image",
