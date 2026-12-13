@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-12 02:30 UTC
+Last updated: 2026-12-13 01:12 UTC
 
 ## Summary
 
@@ -38,7 +38,7 @@ Last updated: 2026-12-12 02:30 UTC
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 0.3 | 1.2 | 0.03 | 1000k | — | chutes | no | text+image | json_mode, structured_outputs, tools, reasoning |
 | `dealignai/GLM-5.3-Flash-UNCENSORED-TEE` | 0.165 | 0.55 | 0.076065 | 1049k | fp8 | sglang | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `google/gemma-4-31B-turbo-TEE` | 0.12 | 0.37 | 0.0708 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
-| `Qwen/Qwen4-35B-A3B-TEE` | 0.039 | 0.29 | 0.002925 | 1049k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
+| `Qwen/Qwen4-35B-A3B-TEE` | 0.029 | 0.175 | 0.00145 | 1049k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `google/gemma-4-26B-A4B-it-TEE` | 0.032 | 0.117 | 0.00864 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `thinkingmachines/Inkling-2-Mini-TEE` | 0.0241 | 0.0965 | 0.0113993 | 262k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 
@@ -47,19 +47,19 @@ Last updated: 2026-12-12 02:30 UTC
 ### Cheapest listed models
 
 - `thinkingmachines/Inkling-2-Mini-TEE` ($0.0241/$0.0965, context 262k, text+image)
+- `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
 - `google/gemma-4-26B-A4B-it-TEE` ($0.032/$0.117, context 262k, text+image)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
 
 ### Cheapest image-capable models
 
 - `thinkingmachines/Inkling-2-Mini-TEE` ($0.0241/$0.0965, context 262k, text+image)
+- `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
 - `google/gemma-4-26B-A4B-it-TEE` ($0.032/$0.117, context 262k, text+image)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
 
 ### Largest context windows
 
 - `Amazon-FMR/Ergo-TEE` ($0.85/$2.65, context 1049k, text)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
+- `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
 - `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` ($0.35/$1.4, context 1049k, text+image)
 
 ### Tool-capable examples
@@ -67,8 +67,8 @@ Last updated: 2026-12-12 02:30 UTC
 - `google/gemma-4-26B-A4B-it-TEE` ($0.032/$0.117, context 262k, text+image)
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.06/$1.25, context 262k, text+image)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.039/$0.29, context 1049k, text+image)
-- `Qwen/Qwen3.6-27B-TEE` ($0.249/$2.43, context 262k, text+image)
+- `zai-org/GLM-5.1-TEE` ($0.94/$2.95, context 203k, text)
+- `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` ($0.35/$1.4, context 1049k, text+image)
 
 ## Routing aliases
 
