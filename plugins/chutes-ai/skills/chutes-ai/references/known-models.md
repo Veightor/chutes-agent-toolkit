@@ -3,15 +3,15 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-14 00:57 UTC
+Last updated: 2026-12-15 06:41 UTC
 
 ## Summary
 
-- Models returned: **23**
-- TEE/confidential-compute models: **15/23**
-- Models advertising `tools`: **23**
-- Models advertising `json_mode`: **23**
-- Models advertising `structured_outputs`: **23**
+- Models returned: **24**
+- TEE/confidential-compute models: **16/24**
+- Models advertising `tools`: **24**
+- Models advertising `json_mode`: **24**
+- Models advertising `structured_outputs`: **24**
 - The models endpoint carries pricing and capability metadata, but not TTFT/TPS latency stats. For live latency/throughput data, use `GET https://api.chutes.ai/invocations/stats/llm` or the `default:latency` / `default:throughput` routing aliases.
 
 ## Live model table (USD per 1M tokens)
@@ -33,6 +33,7 @@ Last updated: 2026-12-14 00:57 UTC
 | `Qwen/Qwen3.5-27B-TEE` | 0.18 | 1.5 | 0.045 | 262k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `orcarouter/Qwen3.8-27B-Uncensored-TEE` | 0.06 | 1.5 | 0.03 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` | 0.35 | 1.4 | 0.049 | 1049k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE` | 0.35 | 1.4 | 0.049 | 1049k | fp8 | sglang | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen3.8-27B-TEE` | 0.06 | 1.25 | 0.01632 | 262k | fp8 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `coder3101/gemma-4-31B-it-heretic-TEE` | 0.4 | 1.2 | 0.2 | 131k | fp4 | sglang | yes | text+image | json_mode, tools, structured_outputs, reasoning |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | 0.3 | 1.2 | 0.03 | 1000k | — | chutes | no | text+image | json_mode, structured_outputs, tools, reasoning |
@@ -66,9 +67,9 @@ Last updated: 2026-12-14 00:57 UTC
 
 - `google/gemma-4-26B-A4B-it-TEE` ($0.032/$0.117, context 262k, text+image)
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
-- `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.06/$1.25, context 262k, text+image)
-- `dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE` ($0.35/$1.4, context 1049k, text+image)
+- `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
+- `Amazon-FMR/Ergo-TEE` ($0.85/$2.65, context 1049k, text)
 
 ## Routing aliases
 
