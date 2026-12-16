@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-15 06:41 UTC
+Last updated: 2026-12-16 04:21 UTC
 
 ## Summary
 
@@ -69,7 +69,7 @@ Last updated: 2026-12-15 06:41 UTC
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
 - `Qwen/Qwen3.8-27B-TEE` ($0.06/$1.25, context 262k, text+image)
 - `Qwen/Qwen4-35B-A3B-TEE` ($0.029/$0.175, context 1049k, text+image)
-- `Amazon-FMR/Ergo-TEE` ($0.85/$2.65, context 1049k, text)
+- `zai-org/GLM-5.1-TEE` ($0.94/$2.95, context 203k, text)
 
 ## Routing aliases
 
