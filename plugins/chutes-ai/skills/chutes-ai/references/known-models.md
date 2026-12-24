@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-23 16:39 UTC
+Last updated: 2026-12-24 16:32 UTC
 
 ## Summary
 
@@ -67,9 +67,9 @@ Last updated: 2026-12-23 16:39 UTC
 ### Tool-capable examples
 
 - `google/gemma-4-26B-A4B-it-TEE` ($0.04/$0.146, context 262k, text+image)
-- `Qwen/Qwen3.8-27B-TEE` ($0.075/$1.56, context 262k, text+image)
-- `thinkingmachines/Inkling-2-Mini-TEE` ($0.06/$0.24, context 262k, text+image)
 - `google/gemma-4-31B-turbo-TEE` ($0.12/$0.37, context 131k, text+image)
+- `Qwen/Qwen3.8-27B-TEE` ($0.075/$1.56, context 262k, text+image)
+- `zai-org/GLM-5.1-TEE` ($1.25/$4, context 203k, text)
 - `dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE` ($0.55/$1.4, context 1049k, text+image)
 
 ## Routing aliases
