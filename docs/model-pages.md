@@ -7,8 +7,8 @@ Unlike [`known-models.md`](known-models.md) (auto-refreshed from `GET /v1/models
 ## Summary
 
 - Model pages catalogued: **27**
-- Chat LLMs (also in `known-models.md`): **6**
-- Non-chat / full-modality chutes: **21**
+- Chat LLMs (also in `known-models.md`): **7**
+- Non-chat / full-modality chutes: **20**
 
 Every model exposes an agent-facing `llms.txt` at `https://chutes.ai/app/chute/<slug>/llms.txt` and a callable OpenAPI spec at `.../openapi.json`.
 
@@ -16,6 +16,7 @@ Every model exposes an agent-facing `llms.txt` at `https://chutes.ai/app/chute/<
 
 | Model | Owner | Modalities | What it is |
 |---|---|---|---|
+| [`deepseek-ai/DeepSeek-V3.2-TEE`](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v3-2-tee) | chutes | text in → text out | deepseek-ai/DeepSeek-V3.2 |
 | [`google/gemma-4-31B-turbo-TEE`](https://chutes.ai/app/chute/chutes-google-gemma-4-31b-turbo-tee) | chutes | text, image in → text out | Gemma-4-31B-IT NVFP4 with DFlash speculative decoding |
 | [`moonshotai/Kimi-K3-TEE`](https://chutes.ai/app/chute/chutes-moonshotai-kimi-k3-tee) | chutes | — | moonshotai/Kimi-K3 |
 | [`Qwen/Qwen3.6-27B-TEE`](https://chutes.ai/app/chute/chutes-qwen-qwen3-6-27b-tee) | chutes | text, image, video in → text out | Qwen/Qwen3.6-27B-FP8 with DFlash speculative decoding |
@@ -64,7 +65,6 @@ Every model exposes an agent-facing `llms.txt` at `https://chutes.ai/app/chute/<
 
 | Model | Owner | Modalities | What it is |
 |---|---|---|---|
-| [`deepseek-ai/DeepSeek-V3.2-TEE`](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v3-2-tee) | chutes | text in → text out | deepseek-ai/DeepSeek-V3.2 |
 | [`deepseek-ai/DeepSeek-V4-Flash-0731-TEE`](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-flash-0731-tee) | chutes | — | DeepSeek-V4-Flash-0731 |
 | [`halo-guard`](https://chutes.ai/app/chute/astroboi-halo-guard) | astroboi | — | Structured guard classifier for Halo0.8B-guard-v1 |
 | [`halo4b-guard-alpha`](https://chutes.ai/app/chute/astroboi-halo4b-guard-alpha) | astroboi | — | Halo Guard Alpha 4B |

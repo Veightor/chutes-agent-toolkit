@@ -32,10 +32,10 @@
       "tagline": "Halo Guard Alpha 4B"
     },
     {
-      "category": "other",
-      "chat_llm": false,
+      "category": "chat-llm",
+      "chat_llm": true,
       "chute_id": "398651e1-5f85-5e50-a513-7c5324e8e839",
-      "in_v1_models_snapshot": false,
+      "in_v1_models_snapshot": true,
       "input_modalities": [
         "text"
       ],
