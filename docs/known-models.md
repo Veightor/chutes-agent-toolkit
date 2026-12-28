@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-27 16:14 UTC
+Last updated: 2026-12-28 20:02 UTC
 
 ## Summary
 
@@ -82,11 +82,11 @@ Last updated: 2026-12-27 16:14 UTC
 
 ### Tool-capable examples
 
-- `Qwen/Qwen3-30B-A3B-Instruct-2507-TEE` ($0.1/$0.32, context 262k, text)
 - `google/gemma-4-26B-A4B-it-TEE` ($0.04/$0.146, context 262k, text+image)
+- `Qwen/Qwen3-30B-A3B-Instruct-2507-TEE` ($0.1/$0.32, context 262k, text)
 - `mistralai/Mistral-Nemo-Instruct-2407-TEE` ($0.03/$0.03, context 131k, text)
+- `google/gemma-4-31B-turbo-TEE` ($0.095/$0.29, context 131k, text+image)
 - `deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE` ($0.65/$3.35, context 1049k, text+image)
-- `Qwen/Qwen3-VL-30B-A3B-Instruct-TEE` ($0.17/$0.65, context 262k, text+image)
 
 ## Routing aliases
 
