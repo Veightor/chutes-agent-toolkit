@@ -6,7 +6,7 @@
       "chute_id": "b7b1b4f3-284f-52f6-99c1-65097fab1ad5",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487533,
+      "created": 1798564349,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
       "id": "google/gemma-4-26B-A4B-it-TEE",
       "input_modalities": [
@@ -32,9 +32,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-969f2250ca617129",
+          "id": "modelperm-9a81fbd039517348",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -42,15 +42,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0002305301444098457,
+          "tao": 0.0002274693072820318,
           "usd": 0.04
         },
         "input_cache_read": {
-          "tao": 6.224313899065835e-05,
+          "tao": 6.141671296614859e-05,
           "usd": 0.0108
         },
         "output": {
-          "tao": 0.0008414350270959368,
+          "tao": 0.000830262971579416,
           "usd": 0.146
         }
       },
@@ -81,7 +81,7 @@
       "chute_id": "dbccddac-c54f-5c07-b045-1ae2f047a046",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487533,
+      "created": 1798564349,
       "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
       "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE",
       "input_modalities": [
@@ -106,9 +106,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-8bb1e9e7660aee9f",
+          "id": "modelperm-8a1407e05cbcde7d",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -116,15 +116,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0005763253610246143,
+          "tao": 0.0005686732682050795,
           "usd": 0.1
         },
         "input_cache_read": {
-          "tao": 0.00028816268051230716,
+          "tao": 0.00028433663410253973,
           "usd": 0.05
         },
         "output": {
-          "tao": 0.0018442411552787657,
+          "tao": 0.0018197544582562544,
           "usd": 0.32
         }
       },
@@ -155,7 +155,7 @@
       "chute_id": "35fa4662-e620-5fe1-836f-7852445b7b53",
       "confidential_compute": true,
       "context_length": 131072,
-      "created": 1798487532,
+      "created": 1798564347,
       "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
       "id": "mistralai/Mistral-Nemo-Instruct-2407-TEE",
       "input_modalities": [
@@ -180,9 +180,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564347,
           "group": null,
-          "id": "modelperm-ba19af84afd57eb5",
+          "id": "modelperm-b883b8490883f214",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -190,15 +190,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.00017289760830738426,
+          "tao": 0.00017060198046152383,
           "usd": 0.03
         },
         "input_cache_read": {
-          "tao": 8.644880415369213e-05,
+          "tao": 8.530099023076192e-05,
           "usd": 0.015
         },
         "output": {
-          "tao": 0.00017289760830738426,
+          "tao": 0.00017060198046152383,
           "usd": 0.03
         }
       },
@@ -226,160 +226,10 @@
       ]
     },
     {
-      "chute_id": "42ee92ba-a537-5a73-8741-876067750db7",
-      "confidential_compute": true,
-      "context_length": 131072,
-      "created": 1798487533,
-      "discount_to_user": 0,
-      "id": "google/gemma-4-31B-turbo-TEE",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "max_model_len": 262144,
-      "max_output_length": 65536,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487533,
-          "group": null,
-          "id": "modelperm-9c5fd0fc6a8b668c",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.0005475090929733835,
-          "usd": 0.095
-        },
-        "input_cache_read": {
-          "tao": 0.00032303036485429633,
-          "usd": 0.05605000000000001
-        },
-        "output": {
-          "tao": 0.0016713435469713812,
-          "usd": 0.29
-        }
-      },
-      "pricing": {
-        "completion": 0.29,
-        "input_cache_read": 0.05605000000000001,
-        "prompt": 0.095
-      },
-      "quantization": "fp4",
-      "root": "nvidia/Gemma-4-31B-IT-NVFP4",
-      "supported_features": [
-        "json_mode",
-        "tools",
-        "structured_outputs",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
-      "chute_id": "567d2b06-2bd7-5df8-9d45-a4164743116c",
-      "confidential_compute": true,
-      "context_length": 1048576,
-      "created": 1798487533,
-      "discount_to_user": 0,
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "max_model_len": 1048576,
-      "max_output_length": 393216,
-      "object": "model",
-      "openrouter": {
-        "slug": "deepseek/deepseek-v4.1-flash-1214"
-      },
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487533,
-          "group": null,
-          "id": "modelperm-bd33d5c8e721200e",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.0037461148466599926,
-          "usd": 0.65
-        },
-        "input_cache_read": {
-          "tao": 3.746114846659996e-05,
-          "usd": 0.006500000000000006
-        },
-        "output": {
-          "tao": 0.019306899594324578,
-          "usd": 3.35
-        }
-      },
-      "pricing": {
-        "completion": 3.35,
-        "input_cache_read": 0.006500000000000006,
-        "prompt": 0.65
-      },
-      "quantization": "fp8",
-      "root": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
       "chute_id": "398651e1-5f85-5e50-a513-7c5324e8e839",
       "confidential_compute": true,
       "context_length": 163840,
-      "created": 1798487533,
+      "created": 1798564349,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
       "id": "deepseek-ai/DeepSeek-V3.2-TEE",
       "input_modalities": [
@@ -404,9 +254,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-88e241ad1aa867a0",
+          "id": "modelperm-b4cd123fba71e920",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -414,15 +264,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.008183820126549522,
+          "tao": 0.008075160408512128,
           "usd": 1.42
         },
         "input_cache_read": {
-          "tao": 0.0017186022265753991,
+          "tao": 0.0016957836857875465,
           "usd": 0.2981999999999999
         },
         "output": {
-          "tao": 0.02708729196815687,
+          "tao": 0.026727643605638736,
           "usd": 4.7
         }
       },
@@ -451,10 +301,83 @@
       ]
     },
     {
+      "chute_id": "42ee92ba-a537-5a73-8741-876067750db7",
+      "confidential_compute": true,
+      "context_length": 131072,
+      "created": 1798564348,
+      "discount_to_user": 0,
+      "id": "google/gemma-4-31B-turbo-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 262144,
+      "max_output_length": 65536,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564348,
+          "group": null,
+          "id": "modelperm-acd23caa98d2ed82",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.0005402396047948255,
+          "usd": 0.095
+        },
+        "input_cache_read": {
+          "tao": 0.0003187413668289471,
+          "usd": 0.05605000000000001
+        },
+        "output": {
+          "tao": 0.0016491524777947303,
+          "usd": 0.29
+        }
+      },
+      "pricing": {
+        "completion": 0.29,
+        "input_cache_read": 0.05605000000000001,
+        "prompt": 0.095
+      },
+      "quantization": "fp4",
+      "root": "nvidia/Gemma-4-31B-IT-NVFP4",
+      "supported_features": [
+        "json_mode",
+        "tools",
+        "structured_outputs",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
       "chute_id": "1d870217-49c4-5575-b5c6-90835eb3bcac",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487533,
+      "created": 1798564349,
       "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
       "id": "Qwen/Qwen3-VL-30B-A3B-Instruct-TEE",
       "input_modalities": [
@@ -480,9 +403,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-94a9fca21a61e999",
+          "id": "modelperm-83e24bce74fa265b",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -490,15 +413,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0009797531137418444,
+          "tao": 0.0009667445559486352,
           "usd": 0.17
         },
         "input_cache_read": {
-          "tao": 0.0004898765568709222,
+          "tao": 0.0004833722779743176,
           "usd": 0.085
         },
         "output": {
-          "tao": 0.0037461148466599926,
+          "tao": 0.003696376243333017,
           "usd": 0.65
         }
       },
@@ -526,10 +449,87 @@
       ]
     },
     {
+      "chute_id": "567d2b06-2bd7-5df8-9d45-a4164743116c",
+      "confidential_compute": true,
+      "context_length": 1048576,
+      "created": 1798564349,
+      "discount_to_user": 0,
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 1048576,
+      "max_output_length": 393216,
+      "object": "model",
+      "openrouter": {
+        "slug": "deepseek/deepseek-v4.1-flash-1214"
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564349,
+          "group": null,
+          "id": "modelperm-a35ac867e56ac652",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.003696376243333017,
+          "usd": 0.65
+        },
+        "input_cache_read": {
+          "tao": 3.69637624333302e-05,
+          "usd": 0.006500000000000006
+        },
+        "output": {
+          "tao": 0.019050554484870162,
+          "usd": 3.35
+        }
+      },
+      "pricing": {
+        "completion": 3.35,
+        "input_cache_read": 0.006500000000000006,
+        "prompt": 0.65
+      },
+      "quantization": "fp8",
+      "root": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
       "chute_id": "9ecb73cc-909b-5334-9cd8-74985945cff5",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487534,
+      "created": 1798564349,
       "discount_to_user": 0,
       "id": "Qwen/Qwen3.8-27B-TEE",
       "input_modalities": [
@@ -552,9 +552,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487534,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-9e27320701142954",
+          "id": "modelperm-a7f9d8abf7fb2724",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -562,15 +562,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.00043224402076846066,
+          "tao": 0.0004265049511538096,
           "usd": 0.075
         },
         "input_cache_read": {
-          "tao": 0.00011757037364902131,
+          "tao": 0.00011600934671383622,
           "usd": 0.0204
         },
         "output": {
-          "tao": 0.008990675631983983,
+          "tao": 0.00887130298399924,
           "usd": 1.56
         }
       },
@@ -602,7 +602,7 @@
       "chute_id": "b048fe26-0352-5c46-acf7-335e527e7f3d",
       "confidential_compute": true,
       "context_length": 202752,
-      "created": 1798487532,
+      "created": 1798564348,
       "discount_to_user": 0,
       "id": "zai-org/GLM-5.1-TEE",
       "input_modalities": [
@@ -618,15 +618,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.011238344539979978,
+          "tao": 0.01108912872999905,
           "usd": 1.95
         },
         "input_cache_read": {
-          "tao": 0.0017981351263967969,
+          "tao": 0.0017742605967998482,
           "usd": 0.31200000000000006
         },
         "output": {
-          "tao": 0.035732172383526085,
+          "tao": 0.03525774262871493,
           "usd": 6.2
         }
       },
@@ -658,7 +658,7 @@
       "chute_id": "21bde615-9ded-5c1b-8252-1c5eb5bb270a",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487531,
+      "created": 1798564348,
       "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
       "input_modalities": [
         "text",
@@ -680,9 +680,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487531,
+          "created": 1798564348,
           "group": null,
-          "id": "modelperm-9ea20832f0cc5221",
+          "id": "modelperm-a83487ac4c38e32a",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -690,15 +690,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.003169789485635379,
+          "tao": 0.003127702975127937,
           "usd": 0.55
         },
         "input_cache_read": {
-          "tao": 0.00044377052798895303,
+          "tao": 0.00043787841651791125,
           "usd": 0.07700000000000001
         },
         "output": {
-          "tao": 0.0080685550543446,
+          "tao": 0.007961425754871113,
           "usd": 1.4
         }
       },
@@ -730,7 +730,7 @@
       "chute_id": "f4b3e1af-1a2d-5791-b824-9e2432cb6d3e",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487532,
+      "created": 1798564348,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
       "id": "Qwen/Qwen4-35B-A3B-TEE",
       "input_modalities": [
@@ -756,9 +756,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564348,
           "group": null,
-          "id": "modelperm-a6174e4594e1065b",
+          "id": "modelperm-8fc8408f398f2e82",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -766,15 +766,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0003457952166147685,
+          "tao": 0.00034120396092304767,
           "usd": 0.06
         },
         "input_cache_read": {
-          "tao": 1.728976083073844e-05,
+          "tao": 1.70601980461524e-05,
           "usd": 0.0030000000000000027
         },
         "output": {
-          "tao": 0.002132403835791073,
+          "tao": 0.002104091092358794,
           "usd": 0.37
         }
       },
@@ -802,168 +802,21 @@
       ]
     },
     {
-      "chute_id": "8f3bb827-b9e6-5487-88bc-ee8f0c6f5810",
-      "confidential_compute": true,
-      "context_length": 131072,
-      "created": 1798487533,
-      "hugging_face_id": "openai/gpt-oss-120b",
-      "id": "openai/gpt-oss-120b-TEE",
-      "input_modalities": [
-        "text"
-      ],
-      "max_model_len": 131072,
-      "max_output_length": 65536,
-      "object": "model",
-      "openrouter": {
-        "slug": "openai/gpt-oss-120b"
-      },
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487533,
-          "group": null,
-          "id": "modelperm-8df2ee0ed91fc67e",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.000691590433229537,
-          "usd": 0.12
-        },
-        "input_cache_read": {
-          "tao": 0.00024205665163033797,
-          "usd": 0.041999999999999996
-        },
-        "output": {
-          "tao": 0.002881626805123071,
-          "usd": 0.5
-        }
-      },
-      "pricing": {
-        "completion": 0.5,
-        "input_cache_read": 0.041999999999999996,
-        "prompt": 0.12
-      },
-      "quantization": "mxfp4",
-      "root": "openai/gpt-oss-120b",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
-      "chute_id": "7aa5e899-c0ba-5482-af48-d3f31d635c9f",
-      "confidential_compute": true,
-      "context_length": 262144,
-      "created": 1798487533,
-      "id": "Qwen/Qwen3.6-27B-TEE",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "max_model_len": 262144,
-      "max_output_length": 65536,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487533,
-          "group": null,
-          "id": "modelperm-9da2e6ee7c248934",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.0017866086191763043,
-          "usd": 0.31
-        },
-        "input_cache_read": {
-          "tao": 0.0006789112752869956,
-          "usd": 0.1178
-        },
-        "output": {
-          "tao": 0.017520290975148272,
-          "usd": 3.04
-        }
-      },
-      "pricing": {
-        "completion": 3.04,
-        "input_cache_read": 0.1178,
-        "prompt": 0.31
-      },
-      "quantization": "fp8",
-      "root": "Qwen/Qwen3.6-27B-FP8",
-      "supported_features": [
-        "json_mode",
-        "tools",
-        "structured_outputs",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
-      "chute_id": "9cc337f5-986e-56da-9841-ef2be117bef7",
+      "chute_id": "fc087156-7968-52d0-9b3c-c441b93d1277",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487533,
-      "hugging_face_id": "tencent/Hy4.1-flash",
-      "id": "tencent/Hy4.1-Flash-TEE",
+      "created": 1798564348,
+      "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+      "id": "moonshotai/Kimi-K3.1-Pro-TEE",
       "input_modalities": [
         "text",
         "image"
       ],
       "max_model_len": 1048576,
-      "max_output_length": 65536,
+      "max_output_length": 65535,
       "object": "model",
       "openrouter": {
-        "slug": "tencent/hy4.1-flash"
+        "slug": "moonshotai/kimi-k3.1-pro"
       },
       "output_modalities": [
         "text"
@@ -978,9 +831,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564348,
           "group": null,
-          "id": "modelperm-96331d1347f8bc2c",
+          "id": "modelperm-9b22544a05262690",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -988,25 +841,25 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0034579521661476853,
-          "usd": 0.6
+          "tao": 0.015354178241537147,
+          "usd": 2.7
         },
         "input_cache_read": {
-          "tao": 0.00034579521661476847,
-          "usd": 0.059999999999999984
+          "tao": 0.0015354178241537143,
+          "usd": 0.26999999999999996
         },
         "output": {
-          "tao": 0.013831808664590741,
-          "usd": 2.4
+          "tao": 0.07677089120768572,
+          "usd": 13.5
         }
       },
       "pricing": {
-        "completion": 2.4,
-        "input_cache_read": 0.059999999999999984,
-        "prompt": 0.6
+        "completion": 13.5,
+        "input_cache_read": 0.26999999999999996,
+        "prompt": 2.7
       },
-      "quantization": "int4",
-      "root": "tencent/Hy4.1-flash-INT4",
+      "quantization": "mxfp4",
+      "root": "moonshotai/Kimi-K3.1-Pro",
       "supported_features": [
         "json_mode",
         "structured_outputs",
@@ -1028,7 +881,7 @@
       "chute_id": "08901219-159f-55a7-87cf-9d0d02744668",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487531,
+      "created": 1798564347,
       "id": "zai-org/GLM-5.2-TEE",
       "input_modalities": [
         "text"
@@ -1049,9 +902,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487531,
+          "created": 1798564347,
           "group": null,
-          "id": "modelperm-ba9f9dc5b9b689ea",
+          "id": "modelperm-8f4272d07c8112a3",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1059,15 +912,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.007780392373832293,
+          "tao": 0.007677089120768574,
           "usd": 1.35
         },
         "input_cache_read": {
-          "tao": 0.0007780392373832291,
+          "tao": 0.0007677089120768572,
           "usd": 0.13499999999999998
         },
         "output": {
-          "tao": 0.024493827843546107,
+          "tao": 0.024168613898715878,
           "usd": 4.25
         }
       },
@@ -1099,7 +952,7 @@
       "chute_id": "c8fe05ec-7a34-571d-9808-4cd64fc8316e",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487533,
+      "created": 1798564349,
       "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
       "input_modalities": [
         "text"
@@ -1120,9 +973,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-889a20934071d1e2",
+          "id": "modelperm-a5dc33723d908f81",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1130,15 +983,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0040342775271723,
+          "tao": 0.0039807128774355565,
           "usd": 0.7
         },
         "input_cache_read": {
-          "tao": 0.0009278838312496288,
+          "tao": 0.0009155639618101778,
           "usd": 0.16099999999999998
         },
         "output": {
-          "tao": 0.013831808664590741,
+          "tao": 0.013648158436921907,
           "usd": 2.4
         }
       },
@@ -1167,10 +1020,158 @@
       ]
     },
     {
+      "chute_id": "7aa5e899-c0ba-5482-af48-d3f31d635c9f",
+      "confidential_compute": true,
+      "context_length": 262144,
+      "created": 1798564349,
+      "id": "Qwen/Qwen3.6-27B-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 262144,
+      "max_output_length": 65536,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564349,
+          "group": null,
+          "id": "modelperm-a032c9d0ea8b07b8",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.0017628871314357463,
+          "usd": 0.31
+        },
+        "input_cache_read": {
+          "tao": 0.0006698971099455836,
+          "usd": 0.1178
+        },
+        "output": {
+          "tao": 0.017287667353434417,
+          "usd": 3.04
+        }
+      },
+      "pricing": {
+        "completion": 3.04,
+        "input_cache_read": 0.1178,
+        "prompt": 0.31
+      },
+      "quantization": "fp8",
+      "root": "Qwen/Qwen3.6-27B-FP8",
+      "supported_features": [
+        "json_mode",
+        "tools",
+        "structured_outputs",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
+      "chute_id": "9cc337f5-986e-56da-9841-ef2be117bef7",
+      "confidential_compute": true,
+      "context_length": 1048576,
+      "created": 1798564349,
+      "hugging_face_id": "tencent/Hy4.1-flash",
+      "id": "tencent/Hy4.1-Flash-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 1048576,
+      "max_output_length": 65536,
+      "object": "model",
+      "openrouter": {
+        "slug": "tencent/hy4.1-flash"
+      },
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564349,
+          "group": null,
+          "id": "modelperm-83d66d1a49144223",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.003412039609230477,
+          "usd": 0.6
+        },
+        "input_cache_read": {
+          "tao": 0.0003412039609230476,
+          "usd": 0.059999999999999984
+        },
+        "output": {
+          "tao": 0.013648158436921907,
+          "usd": 2.4
+        }
+      },
+      "pricing": {
+        "completion": 2.4,
+        "input_cache_read": 0.059999999999999984,
+        "prompt": 0.6
+      },
+      "quantization": "int4",
+      "root": "tencent/Hy4.1-flash-INT4",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
       "chute_id": "d24fc0ce-25e3-5377-8e8a-af99ee9bb70d",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487532,
+      "created": 1798564348,
       "id": "Qwen/Qwen3.5-27B-TEE",
       "input_modalities": [
         "text",
@@ -1192,9 +1193,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564348,
           "group": null,
-          "id": "modelperm-993364c3a4cf382c",
+          "id": "modelperm-918f2c64856b66f6",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1202,15 +1203,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.001296732062305382,
+          "tao": 0.0012795148534614287,
           "usd": 0.225
         },
         "input_cache_read": {
-          "tao": 0.0003241830155763455,
+          "tao": 0.0003198787133653572,
           "usd": 0.05625
         },
         "output": {
-          "tao": 0.010834916787262748,
+          "tao": 0.010691057442255493,
           "usd": 1.88
         }
       },
@@ -1239,84 +1240,10 @@
       ]
     },
     {
-      "chute_id": "6320ab82-9e94-5d63-8e38-d136f61dc157",
-      "confidential_compute": true,
-      "context_length": 262144,
-      "created": 1798487533,
-      "hugging_face_id": "Qwen/Qwen3-Coder-Next",
-      "id": "Qwen/Qwen3-Coder-Next-TEE",
-      "input_modalities": [
-        "text"
-      ],
-      "max_model_len": 262144,
-      "max_output_length": 65536,
-      "object": "model",
-      "openrouter": {
-        "slug": "qwen/qwen3-coder-next"
-      },
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487533,
-          "group": null,
-          "id": "modelperm-b2798f546bdb8f5e",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.0006339578971270756,
-          "usd": 0.11
-        },
-        "input_cache_read": {
-          "tao": 0.000285281053707184,
-          "usd": 0.049499999999999995
-        },
-        "output": {
-          "tao": 0.0046106028881969146,
-          "usd": 0.8
-        }
-      },
-      "pricing": {
-        "completion": 0.8,
-        "input_cache_read": 0.049499999999999995,
-        "prompt": 0.11
-      },
-      "quantization": "fp4",
-      "root": "RedHatAI/Qwen3-Coder-Next-NVFP4",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
       "chute_id": "05541a55-e5aa-5b4e-baaa-afe391d06f0a",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487531,
+      "created": 1798564347,
       "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
       "id": "thinkingmachines/Inkling-2-Mini-TEE",
       "input_modalities": [
@@ -1342,9 +1269,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487531,
+          "created": 1798564347,
           "group": null,
-          "id": "modelperm-8008bc206174a912",
+          "id": "modelperm-acfdae415877f2ba",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1352,15 +1279,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0003457952166147685,
+          "tao": 0.00034120396092304767,
           "usd": 0.06
         },
         "input_cache_read": {
-          "tao": 0.0001635611374587855,
+          "tao": 0.00016138947351660154,
           "usd": 0.02838
         },
         "output": {
-          "tao": 0.001383180866459074,
+          "tao": 0.0013648158436921907,
           "usd": 0.24
         }
       },
@@ -1388,18 +1315,21 @@
       ]
     },
     {
-      "chute_id": "efb78c51-998a-5b4b-b9cc-2242b7ae87e9",
+      "chute_id": "6320ab82-9e94-5d63-8e38-d136f61dc157",
       "confidential_compute": true,
       "context_length": 262144,
-      "created": 1798487532,
-      "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+      "created": 1798564349,
+      "hugging_face_id": "Qwen/Qwen3-Coder-Next",
+      "id": "Qwen/Qwen3-Coder-Next-TEE",
       "input_modalities": [
-        "text",
-        "image"
+        "text"
       ],
       "max_model_len": 262144,
       "max_output_length": 65536,
       "object": "model",
+      "openrouter": {
+        "slug": "qwen/qwen3-coder-next"
+      },
       "output_modalities": [
         "text"
       ],
@@ -1413,9 +1343,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-8b1dc2c921bc1153",
+          "id": "modelperm-a8a8d03001105228",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1423,30 +1353,29 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0005763253610246143,
-          "usd": 0.1
+          "tao": 0.0006255405950255875,
+          "usd": 0.11
         },
         "input_cache_read": {
-          "tao": 0.00028816268051230716,
-          "usd": 0.05
+          "tao": 0.0002814932677615143,
+          "usd": 0.049499999999999995
         },
         "output": {
-          "tao": 0.011526507220492284,
-          "usd": 2.0
+          "tao": 0.004549386145640636,
+          "usd": 0.8
         }
       },
       "pricing": {
-        "completion": 2.0,
-        "input_cache_read": 0.05,
-        "prompt": 0.1
+        "completion": 0.8,
+        "input_cache_read": 0.049499999999999995,
+        "prompt": 0.11
       },
-      "quantization": "fp8",
-      "root": "cxmplex/Qwen3.8-27B-Uncensored-FP8",
+      "quantization": "fp4",
+      "root": "RedHatAI/Qwen3-Coder-Next-NVFP4",
       "supported_features": [
         "json_mode",
-        "tools",
         "structured_outputs",
-        "reasoning"
+        "tools"
       ],
       "supported_sampling_parameters": [
         "temperature",
@@ -1460,21 +1389,20 @@
       ]
     },
     {
-      "chute_id": "fc087156-7968-52d0-9b3c-c441b93d1277",
+      "chute_id": "8f3bb827-b9e6-5487-88bc-ee8f0c6f5810",
       "confidential_compute": true,
-      "context_length": 1048576,
-      "created": 1798487532,
-      "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
-      "id": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "context_length": 131072,
+      "created": 1798564349,
+      "hugging_face_id": "openai/gpt-oss-120b",
+      "id": "openai/gpt-oss-120b-TEE",
       "input_modalities": [
-        "text",
-        "image"
+        "text"
       ],
-      "max_model_len": 1048576,
-      "max_output_length": 65535,
+      "max_model_len": 131072,
+      "max_output_length": 65536,
       "object": "model",
       "openrouter": {
-        "slug": "moonshotai/kimi-k3.1-pro"
+        "slug": "openai/gpt-oss-120b"
       },
       "output_modalities": [
         "text"
@@ -1489,9 +1417,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-9e84e130aca941b0",
+          "id": "modelperm-a3b90aac9fd7dbc9",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1499,25 +1427,25 @@
       ],
       "price": {
         "input": {
-          "tao": 0.015560784747664586,
-          "usd": 2.7
+          "tao": 0.0006824079218460953,
+          "usd": 0.12
         },
         "input_cache_read": {
-          "tao": 0.0015560784747664582,
-          "usd": 0.26999999999999996
+          "tao": 0.00023884277264613334,
+          "usd": 0.041999999999999996
         },
         "output": {
-          "tao": 0.07780392373832293,
-          "usd": 13.5
+          "tao": 0.0028433663410253975,
+          "usd": 0.5
         }
       },
       "pricing": {
-        "completion": 13.5,
-        "input_cache_read": 0.26999999999999996,
-        "prompt": 2.7
+        "completion": 0.5,
+        "input_cache_read": 0.041999999999999996,
+        "prompt": 0.12
       },
       "quantization": "mxfp4",
-      "root": "moonshotai/Kimi-K3.1-Pro",
+      "root": "openai/gpt-oss-120b",
       "supported_features": [
         "json_mode",
         "structured_outputs",
@@ -1539,7 +1467,7 @@
       "chute_id": "53acf3b1-e0a0-5a20-940e-a3972b14d68f",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487531,
+      "created": 1798564347,
       "discount_to_user": 0,
       "id": "Amazon-FMR/Ergo-TEE",
       "input_modalities": [
@@ -1561,9 +1489,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487531,
+          "created": 1798564347,
           "group": null,
-          "id": "modelperm-92833c52b00901a5",
+          "id": "modelperm-8d9d1104ba674bd1",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1571,15 +1499,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.009221205776393829,
+          "tao": 0.009098772291281271,
           "usd": 1.6
         },
         "input_cache_read": {
-          "tao": 0.00031352099639739045,
+          "tao": 0.00030935825790356355,
           "usd": 0.05440000000000005
         },
         "output": {
-          "tao": 0.029104430731743017,
+          "tao": 0.028718000044356512,
           "usd": 5.05
         }
       },
@@ -1590,6 +1518,78 @@
       },
       "quantization": "mxfp4",
       "root": "Amazon-FMR/Ergo",
+      "supported_features": [
+        "json_mode",
+        "tools",
+        "structured_outputs",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
+      "chute_id": "efb78c51-998a-5b4b-b9cc-2242b7ae87e9",
+      "confidential_compute": true,
+      "context_length": 262144,
+      "created": 1798564348,
+      "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 262144,
+      "max_output_length": 65536,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564348,
+          "group": null,
+          "id": "modelperm-8ec1e406bf684da8",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.0005686732682050795,
+          "usd": 0.1
+        },
+        "input_cache_read": {
+          "tao": 0.00028433663410253973,
+          "usd": 0.05
+        },
+        "output": {
+          "tao": 0.01137346536410159,
+          "usd": 2.0
+        }
+      },
+      "pricing": {
+        "completion": 2.0,
+        "input_cache_read": 0.05,
+        "prompt": 0.1
+      },
+      "quantization": "fp8",
+      "root": "cxmplex/Qwen3.8-27B-Uncensored-FP8",
       "supported_features": [
         "json_mode",
         "tools",
@@ -1625,15 +1625,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.004898765568709221,
+          "tao": 0.004833722779743176,
           "usd": 0.85
         },
         "input_cache_read": {
-          "tao": 0.000691590433229537,
+          "tao": 0.0006824079218460953,
           "usd": 0.12
         },
         "output": {
-          "tao": 0.015272622067152276,
+          "tao": 0.015069841607434605,
           "usd": 2.65
         }
       },
@@ -1679,15 +1679,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.0011526507220492286,
+          "tao": 0.001137346536410159,
           "usd": 0.2
         },
         "input_cache_read": {
-          "tao": 2.8816268051230714e-05,
+          "tao": 2.8433663410253975e-05,
           "usd": 0.005
         },
         "output": {
-          "tao": 0.0046106028881969146,
+          "tao": 0.004549386145640636,
           "usd": 0.8
         }
       },
@@ -1718,7 +1718,7 @@
       "chute_id": "9b19afbc-2930-55eb-b919-6d53829f09cf",
       "confidential_compute": true,
       "context_length": 1048576,
-      "created": 1798487533,
+      "created": 1798564349,
       "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
       "id": "meta/Muse-Glimmer-1.5-30B-TEE",
       "input_modalities": [
@@ -1744,9 +1744,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487533,
+          "created": 1798564349,
           "group": null,
-          "id": "modelperm-8c6212b4b8ffe1b6",
+          "id": "modelperm-92a37c79b8d33fa7",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -1754,15 +1754,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0017289760830738426,
+          "tao": 0.0017060198046152384,
           "usd": 0.3
         },
         "input_cache_read": {
-          "tao": 0.00022476689079959955,
+          "tao": 0.000221782574599981,
           "usd": 0.039
         },
         "output": {
-          "tao": 0.0069159043322953705,
+          "tao": 0.006824079218460954,
           "usd": 1.2
         }
       },
@@ -1773,110 +1773,6 @@
       },
       "quantization": "fp4",
       "root": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
-      "chute_id": "b79857a9-836d-5783-ae47-e092275373db",
-      "confidential_compute": false,
-      "context_length": 1000000,
-      "created": 1798173016,
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "max_output_length": 393216,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "chutes",
-      "parent": null,
-      "price": {
-        "input": {
-          "tao": 0.0011526507220492286,
-          "usd": 0.2
-        },
-        "input_cache_read": {
-          "tao": 2.8816268051230714e-05,
-          "usd": 0.005
-        },
-        "output": {
-          "tao": 0.0046106028881969146,
-          "usd": 0.8
-        }
-      },
-      "pricing": {
-        "completion": 0.8,
-        "input_cache_read": 0.005,
-        "prompt": 0.2
-      },
-      "root": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "stop"
-      ]
-    },
-    {
-      "chute_id": "8cadfde4-1604-5e13-a753-8a3941add625",
-      "confidential_compute": false,
-      "context_length": 1000000,
-      "created": 1795278068,
-      "id": "Qwen/Qwen4-Max",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "max_output_length": 131072,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "chutes",
-      "parent": null,
-      "price": {
-        "input": {
-          "tao": 0.008644880415369214,
-          "usd": 1.5
-        },
-        "input_cache_read": {
-          "tao": 0.00043224402076846066,
-          "usd": 0.075
-        },
-        "output": {
-          "tao": 0.025934641246107643,
-          "usd": 4.5
-        }
-      },
-      "pricing": {
-        "completion": 4.5,
-        "input_cache_read": 0.075,
-        "prompt": 1.5
-      },
-      "root": "Qwen/Qwen4-Max",
       "supported_features": [
         "json_mode",
         "structured_outputs",
@@ -1912,15 +1808,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.007059985672551525,
+          "tao": 0.006966247535512224,
           "usd": 1.225
         },
         "input_cache_read": {
-          "tao": 0.001411997134510305,
+          "tao": 0.0013932495071024447,
           "usd": 0.245
         },
         "output": {
-          "tao": 0.02218852639944765,
+          "tao": 0.02189392082589556,
           "usd": 3.85
         }
       },
@@ -1930,59 +1826,6 @@
         "prompt": 1.225
       },
       "root": "zai-org/GLM-5.3",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
-      "chute_id": "d86bda6f-f327-538c-9e23-44f7372e1cb8",
-      "confidential_compute": false,
-      "context_length": 1000000,
-      "created": 1793022548,
-      "id": "Qwen/Qwen3.8-2.4T-A95B",
-      "input_modalities": [
-        "text"
-      ],
-      "max_output_length": 131072,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "chutes",
-      "parent": null,
-      "price": {
-        "input": {
-          "tao": 0.011526507220492284,
-          "usd": 2.0
-        },
-        "input_cache_read": {
-          "tao": 0.0014408134025615355,
-          "usd": 0.25
-        },
-        "output": {
-          "tao": 0.034579521661476854,
-          "usd": 6.0
-        }
-      },
-      "pricing": {
-        "completion": 6.0,
-        "input_cache_read": 0.25,
-        "prompt": 2.0
-      },
-      "root": "Qwen/Qwen3.8-2.4T-A95B",
       "supported_features": [
         "json_mode",
         "structured_outputs",
@@ -2020,15 +1863,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.004795027003724791,
+          "tao": 0.004731361591466261,
           "usd": 0.832
         },
         "input_cache_read": {
-          "tao": 0.0009624633529111058,
+          "tao": 0.0009496843579024827,
           "usd": 0.167
         },
         "output": {
-          "tao": 0.020171387635861498,
+          "tao": 0.01990356438717778,
           "usd": 3.5
         }
       },
@@ -2056,10 +1899,167 @@
       ]
     },
     {
+      "chute_id": "8cadfde4-1604-5e13-a753-8a3941add625",
+      "confidential_compute": false,
+      "context_length": 1000000,
+      "created": 1795278068,
+      "id": "Qwen/Qwen4-Max",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "max_output_length": 131072,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "chutes",
+      "parent": null,
+      "price": {
+        "input": {
+          "tao": 0.008530099023076191,
+          "usd": 1.5
+        },
+        "input_cache_read": {
+          "tao": 0.0004265049511538096,
+          "usd": 0.075
+        },
+        "output": {
+          "tao": 0.025590297069228576,
+          "usd": 4.5
+        }
+      },
+      "pricing": {
+        "completion": 4.5,
+        "input_cache_read": 0.075,
+        "prompt": 1.5
+      },
+      "root": "Qwen/Qwen4-Max",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
+      "chute_id": "d86bda6f-f327-538c-9e23-44f7372e1cb8",
+      "confidential_compute": false,
+      "context_length": 1000000,
+      "created": 1793022548,
+      "id": "Qwen/Qwen3.8-2.4T-A95B",
+      "input_modalities": [
+        "text"
+      ],
+      "max_output_length": 131072,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "chutes",
+      "parent": null,
+      "price": {
+        "input": {
+          "tao": 0.01137346536410159,
+          "usd": 2.0
+        },
+        "input_cache_read": {
+          "tao": 0.0014216831705126988,
+          "usd": 0.25
+        },
+        "output": {
+          "tao": 0.034120396092304765,
+          "usd": 6.0
+        }
+      },
+      "pricing": {
+        "completion": 6.0,
+        "input_cache_read": 0.25,
+        "prompt": 2.0
+      },
+      "root": "Qwen/Qwen3.8-2.4T-A95B",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
+      "chute_id": "b79857a9-836d-5783-ae47-e092275373db",
+      "confidential_compute": false,
+      "context_length": 1000000,
+      "created": 1798173016,
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_output_length": 393216,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "chutes",
+      "parent": null,
+      "price": {
+        "input": {
+          "tao": 0.001137346536410159,
+          "usd": 0.2
+        },
+        "input_cache_read": {
+          "tao": 2.8433663410253975e-05,
+          "usd": 0.005
+        },
+        "output": {
+          "tao": 0.004549386145640636,
+          "usd": 0.8
+        }
+      },
+      "pricing": {
+        "completion": 0.8,
+        "input_cache_read": 0.005,
+        "prompt": 0.2
+      },
+      "root": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "stop"
+      ]
+    },
+    {
       "chute_id": "9643396e-db40-50b0-96ae-af7c26469fa2",
       "confidential_compute": true,
       "context_length": 131072,
-      "created": 1798487532,
+      "created": 1798564348,
       "id": "coder3101/gemma-4-31B-it-heretic-TEE",
       "input_modalities": [
         "text",
@@ -2081,9 +2081,9 @@
           "allow_sampling": true,
           "allow_search_indices": false,
           "allow_view": true,
-          "created": 1798487532,
+          "created": 1798564348,
           "group": null,
-          "id": "modelperm-a059dd1db8234582",
+          "id": "modelperm-bbe1f9f99b7e60e5",
           "is_blocking": false,
           "object": "model_permission",
           "organization": "*"
@@ -2091,15 +2091,15 @@
       ],
       "price": {
         "input": {
-          "tao": 0.0023053014440984573,
+          "tao": 0.002274693072820318,
           "usd": 0.4
         },
         "input_cache_read": {
-          "tao": 0.0011526507220492286,
+          "tao": 0.001137346536410159,
           "usd": 0.2
         },
         "output": {
-          "tao": 0.0069159043322953705,
+          "tao": 0.006824079218460954,
           "usd": 1.2
         }
       },
@@ -2114,6 +2114,79 @@
         "json_mode",
         "tools",
         "structured_outputs",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "top_k",
+        "repetition_penalty",
+        "frequency_penalty",
+        "presence_penalty",
+        "stop",
+        "seed"
+      ]
+    },
+    {
+      "chute_id": "b79ce8ea-7824-5e2e-8483-aa82c6d3ee68",
+      "confidential_compute": true,
+      "context_length": 262144,
+      "created": 1798564348,
+      "hugging_face_id": "affine-sn120/Affine-I-9B",
+      "id": "sn120/SN120-I-9B-TEE",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_model_len": 262144,
+      "max_output_length": 262144,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "vllm",
+      "parent": null,
+      "permission": [
+        {
+          "allow_create_engine": false,
+          "allow_fine_tuning": false,
+          "allow_logprobs": true,
+          "allow_sampling": true,
+          "allow_search_indices": false,
+          "allow_view": true,
+          "created": 1798564348,
+          "group": null,
+          "id": "modelperm-817ca414100d87b4",
+          "is_blocking": false,
+          "object": "model_permission",
+          "organization": "*"
+        }
+      ],
+      "price": {
+        "input": {
+          "tao": 0.0001740140200707543,
+          "usd": 0.0306
+        },
+        "input_cache_read": {
+          "tao": 1.7401402007075427e-05,
+          "usd": 0.0030599999999999994
+        },
+        "output": {
+          "tao": 0.0006954874070148122,
+          "usd": 0.1223
+        }
+      },
+      "pricing": {
+        "completion": 0.1223,
+        "input_cache_read": 0.0030599999999999994,
+        "prompt": 0.0306
+      },
+      "quantization": "bf16",
+      "root": "affine-sn120/Affine-I-9B",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
+        "tools",
         "reasoning"
       ],
       "supported_sampling_parameters": [
@@ -2146,15 +2219,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.0011526507220492286,
+          "tao": 0.001137346536410159,
           "usd": 0.2
         },
         "input_cache_read": {
-          "tao": 2.8816268051230714e-05,
+          "tao": 2.8433663410253975e-05,
           "usd": 0.005
         },
         "output": {
-          "tao": 0.0046106028881969146,
+          "tao": 0.004549386145640636,
           "usd": 0.8
         }
       },
@@ -2177,79 +2250,6 @@
       ]
     },
     {
-      "chute_id": "b79ce8ea-7824-5e2e-8483-aa82c6d3ee68",
-      "confidential_compute": true,
-      "context_length": 262144,
-      "created": 1798487532,
-      "hugging_face_id": "affine-sn120/Affine-I-9B",
-      "id": "sn120/SN120-I-9B-TEE",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "max_model_len": 262144,
-      "max_output_length": 262144,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "vllm",
-      "parent": null,
-      "permission": [
-        {
-          "allow_create_engine": false,
-          "allow_fine_tuning": false,
-          "allow_logprobs": true,
-          "allow_sampling": true,
-          "allow_search_indices": false,
-          "allow_view": true,
-          "created": 1798487532,
-          "group": null,
-          "id": "modelperm-80c41d61ec354a50",
-          "is_blocking": false,
-          "object": "model_permission",
-          "organization": "*"
-        }
-      ],
-      "price": {
-        "input": {
-          "tao": 0.00017635556047353195,
-          "usd": 0.0306
-        },
-        "input_cache_read": {
-          "tao": 1.763555604735319e-05,
-          "usd": 0.0030599999999999994
-        },
-        "output": {
-          "tao": 0.0007048459165331033,
-          "usd": 0.1223
-        }
-      },
-      "pricing": {
-        "completion": 0.1223,
-        "input_cache_read": 0.0030599999999999994,
-        "prompt": 0.0306
-      },
-      "quantization": "bf16",
-      "root": "affine-sn120/Affine-I-9B",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "top_k",
-        "repetition_penalty",
-        "frequency_penalty",
-        "presence_penalty",
-        "stop",
-        "seed"
-      ]
-    },
-    {
       "chute_id": "e90dc257-7fe9-5e49-bc49-4a6ad93ef535",
       "confidential_compute": false,
       "context_length": 1000000,
@@ -2269,15 +2269,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.0008183820126549522,
+          "tao": 0.0008075160408512128,
           "usd": 0.142
         },
         "input_cache_read": {
-          "tao": 8.760145487574137e-05,
+          "tao": 8.643833676717208e-05,
           "usd": 0.0152
         },
         "output": {
-          "tao": 0.0025704111101697794,
+          "tao": 0.0025362827761946545,
           "usd": 0.446
         }
       },
@@ -2304,6 +2304,56 @@
       ]
     },
     {
+      "chute_id": "baa5d71d-e46a-5001-9b04-2cf713522492",
+      "confidential_compute": false,
+      "context_length": 1048576,
+      "created": 1798173045,
+      "id": "zai-org/GLM-5.4",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "max_output_length": 131072,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "chutes",
+      "parent": null,
+      "price": {
+        "input": {
+          "tao": 0.007432559615440388,
+          "usd": 1.307
+        },
+        "input_cache_read": {
+          "tao": 0.0014842372300152575,
+          "usd": 0.261
+        },
+        "output": {
+          "tao": 0.023355411125182614,
+          "usd": 4.107
+        }
+      },
+      "pricing": {
+        "completion": 4.107,
+        "input_cache_read": 0.261,
+        "prompt": 1.307
+      },
+      "root": "zai-org/GLM-5.4",
+      "supported_features": [
+        "json_mode",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "stop",
+        "seed"
+      ]
+    },
+    {
       "chute_id": "3200d3cc-6583-535b-b104-1f87c2397698",
       "confidential_compute": false,
       "context_length": 1048576,
@@ -2321,15 +2371,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.01411997134510305,
+          "tao": 0.013932495071024448,
           "usd": 2.45
         },
         "input_cache_read": {
-          "tao": 0.00282399426902061,
+          "tao": 0.0027864990142048894,
           "usd": 0.49
         },
         "output": {
-          "tao": 0.0443770527988953,
+          "tao": 0.04378784165179112,
           "usd": 7.7
         }
       },
@@ -2357,56 +2407,6 @@
       ]
     },
     {
-      "chute_id": "baa5d71d-e46a-5001-9b04-2cf713522492",
-      "confidential_compute": false,
-      "context_length": 1048576,
-      "created": 1798173045,
-      "id": "zai-org/GLM-5.4",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "max_output_length": 131072,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "chutes",
-      "parent": null,
-      "price": {
-        "input": {
-          "tao": 0.0075325724685917075,
-          "usd": 1.307
-        },
-        "input_cache_read": {
-          "tao": 0.0015042091922742432,
-          "usd": 0.261
-        },
-        "output": {
-          "tao": 0.023669682577280908,
-          "usd": 4.107
-        }
-      },
-      "pricing": {
-        "completion": 4.107,
-        "input_cache_read": 0.261,
-        "prompt": 1.307
-      },
-      "root": "zai-org/GLM-5.4",
-      "supported_features": [
-        "json_mode",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "stop",
-        "seed"
-      ]
-    },
-    {
       "chute_id": "cb177979-3b79-5508-bcbe-5e7f3f5cec75",
       "confidential_compute": false,
       "context_length": 1000000,
@@ -2426,15 +2426,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.011526507220492284,
+          "tao": 0.01137346536410159,
           "usd": 2.0
         },
         "input_cache_read": {
-          "tao": 0.0014408134025615355,
+          "tao": 0.0014216831705126988,
           "usd": 0.25
         },
         "output": {
-          "tao": 0.034579521661476854,
+          "tao": 0.034120396092304765,
           "usd": 6.0
         }
       },
@@ -2462,54 +2462,6 @@
       ]
     },
     {
-      "chute_id": "8b468869-8755-5298-a09e-80c0e0f72fb5",
-      "confidential_compute": false,
-      "context_length": 1000000,
-      "created": 1798173005,
-      "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "input_modalities": [
-        "text"
-      ],
-      "max_output_length": 393216,
-      "object": "model",
-      "output_modalities": [
-        "text"
-      ],
-      "owned_by": "chutes",
-      "parent": null,
-      "price": {
-        "input": {
-          "tao": 0.009221205776393829,
-          "usd": 1.6
-        },
-        "input_cache_read": {
-          "tao": 0.000766512730162737,
-          "usd": 0.133
-        },
-        "output": {
-          "tao": 0.018442411552787658,
-          "usd": 3.2
-        }
-      },
-      "pricing": {
-        "completion": 3.2,
-        "input_cache_read": 0.133,
-        "prompt": 1.6
-      },
-      "root": "deepseek-ai/DeepSeek-V4-Pro",
-      "supported_features": [
-        "json_mode",
-        "structured_outputs",
-        "tools",
-        "reasoning"
-      ],
-      "supported_sampling_parameters": [
-        "temperature",
-        "top_p",
-        "stop"
-      ]
-    },
-    {
       "chute_id": "7f32ef2d-ae49-5aec-8ca0-de14a76ccb67",
       "confidential_compute": false,
       "context_length": 1000000,
@@ -2527,15 +2479,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.0023686972338111643,
+          "tao": 0.0023372471323228764,
           "usd": 0.411
         },
         "input_cache_read": {
-          "tao": 0.00023629339802009184,
+          "tao": 0.0002331560399640826,
           "usd": 0.041
         },
         "output": {
-          "tao": 0.007100328447823248,
+          "tao": 0.007006054664286579,
           "usd": 1.232
         }
       },
@@ -2547,6 +2499,54 @@
       "root": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "supported_features": [
         "json_mode",
+        "tools",
+        "reasoning"
+      ],
+      "supported_sampling_parameters": [
+        "temperature",
+        "top_p",
+        "stop"
+      ]
+    },
+    {
+      "chute_id": "8b468869-8755-5298-a09e-80c0e0f72fb5",
+      "confidential_compute": false,
+      "context_length": 1000000,
+      "created": 1798173005,
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "input_modalities": [
+        "text"
+      ],
+      "max_output_length": 393216,
+      "object": "model",
+      "output_modalities": [
+        "text"
+      ],
+      "owned_by": "chutes",
+      "parent": null,
+      "price": {
+        "input": {
+          "tao": 0.009098772291281271,
+          "usd": 1.6
+        },
+        "input_cache_read": {
+          "tao": 0.0007563354467127558,
+          "usd": 0.133
+        },
+        "output": {
+          "tao": 0.018197544582562543,
+          "usd": 3.2
+        }
+      },
+      "pricing": {
+        "completion": 3.2,
+        "input_cache_read": 0.133,
+        "prompt": 1.6
+      },
+      "root": "deepseek-ai/DeepSeek-V4-Pro",
+      "supported_features": [
+        "json_mode",
+        "structured_outputs",
         "tools",
         "reasoning"
       ],
@@ -2574,15 +2574,15 @@
       "parent": null,
       "price": {
         "input": {
-          "tao": 0.010759994490329548,
+          "tao": 0.010617129917388834,
           "usd": 1.867
         },
         "input_cache_read": {
-          "tao": 0.002155456850232057,
+          "tao": 0.0021268380230869974,
           "usd": 0.374
         },
         "output": {
-          "tao": 0.033813008931314115,
+          "tao": 0.03336406064559201,
           "usd": 5.867
         }
       },
@@ -2662,7 +2662,7 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-28T20:02:49Z",
+  "fetched_at": "2026-12-29T17:17:49Z",
   "object": "list",
   "source": "https://llm.chutes.ai/v1/models"
 }
