@@ -3,7 +3,7 @@
 This file is generated from the public Chutes OpenAI-compatible model endpoint. Do not edit it by hand; run `python3 scripts/update_chutes_models.py` instead.
 
 Source: `GET https://llm.chutes.ai/v1/models` (no auth headers sent)
-Last updated: 2026-12-30 17:02 UTC
+Last updated: 2026-12-31 17:14 UTC
 
 ## Summary
 
@@ -28,7 +28,7 @@ Last updated: 2026-12-30 17:02 UTC
 | `Amazon-FMR/Ergo-TEE` | 1.6 | 5.05 | 0.0544 | 1049k | mxfp4 | vllm | yes | text | json_mode, tools, structured_outputs, reasoning |
 | `deepseek-ai/DeepSeek-V3.2-TEE` | 1.42 | 4.7 | 0.2982 | 164k | fp8 | vllm | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `Qwen/Qwen4-Max` | 1.5 | 4.5 | 0.075 | 1000k | — | chutes | no | text+image+video | json_mode, structured_outputs, tools, reasoning |
-| `zai-org/GLM-5.4-TEE` | 1.4 | 4.4 | 0.25998 | 262k | fp4 | vllm | yes | text | json_mode, structured_outputs, tools, reasoning |
+| `zai-org/GLM-5.4-TEE` | 1.4 | 4.4 | 0.25998 | 262k | fp4 | vllm | yes | text+image | json_mode, structured_outputs, tools, reasoning |
 | `zai-org/GLM-5.2-TEE` | 1.35 | 4.25 | 0.135 | 1049k | fp4 | vllm | yes | text | json_mode, structured_outputs, tools, reasoning |
 | `zai-org/GLM-5.4` | 1.307 | 4.107 | 0.261 | 1049k | — | chutes | no | text+image+video | json_mode, tools, reasoning |
 | `zai-org/GLM-5.3` | 1.225 | 3.85 | 0.245 | 1049k | — | chutes | no | text | json_mode, structured_outputs, tools, reasoning |
@@ -85,9 +85,9 @@ Last updated: 2026-12-30 17:02 UTC
 
 - `google/gemma-4-26B-A4B-it-TEE` ($0.04/$0.146, context 262k, text+image)
 - `Qwen/Qwen3-30B-A3B-Instruct-2507-TEE` ($0.1/$0.32, context 262k, text)
-- `Qwen/Qwen3-VL-30B-A3B-Instruct-TEE` ($0.17/$0.65, context 262k, text+image)
-- `mistralai/Mistral-Nemo-Instruct-2407-TEE` ($0.03/$0.03, context 131k, text)
 - `deepseek-ai/DeepSeek-V3.2-TEE` ($1.42/$4.7, context 164k, text)
+- `mistralai/Mistral-Nemo-Instruct-2407-TEE` ($0.03/$0.03, context 131k, text)
+- `Qwen/Qwen3-VL-30B-A3B-Instruct-TEE` ($0.17/$0.65, context 262k, text+image)
 
 ## Routing aliases
 
